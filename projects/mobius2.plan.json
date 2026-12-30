@@ -1,0 +1,1508 @@
+{
+  "format": "sheverev-plan-studio",
+  "version": 1,
+  "app": "SHEVEREV ARCH PLAN STUDIO",
+  "savedAt": "2026-12-30T18:35:21.986Z",
+  "project": {
+    "id": "proj-myah6d4j-0q9ay",
+    "name": "MÖBIUS2 · MG22",
+    "units": "mm",
+    "levels": [
+      {
+        "id": "level-1",
+        "name": "Этаж 1",
+        "elevation": 0,
+        "height": 3000
+      }
+    ],
+    "activeLevelId": "level-1",
+    "materials": {
+      "mat-exterior": {
+        "id": "mat-exterior",
+        "name": "Фасад · тёплая штукатурка",
+        "color": "#E6DED2",
+        "roughness": 0.92,
+        "metalness": 0
+      },
+      "mat-bearing": {
+        "id": "mat-bearing",
+        "name": "Несущая · бетон",
+        "color": "#D3CBC0",
+        "roughness": 0.88,
+        "metalness": 0
+      },
+      "mat-partition": {
+        "id": "mat-partition",
+        "name": "Перегородка · ГКЛ",
+        "color": "#E1DAD0",
+        "roughness": 0.9,
+        "metalness": 0
+      },
+      "mat-glass": {
+        "id": "mat-glass",
+        "name": "Стекло",
+        "color": "#A9C6D2",
+        "roughness": 0.08,
+        "metalness": 0,
+        "opacity": 0.34
+      }
+    },
+    "wallTypes": {
+      "wt-100": {
+        "id": "wt-100",
+        "name": "Перегородка 100",
+        "thickness": 100,
+        "height": 3000,
+        "materialId": "mat-partition",
+        "refLine": "axis"
+      },
+      "wt-150": {
+        "id": "wt-150",
+        "name": "Перегородка 150",
+        "thickness": 150,
+        "height": 3000,
+        "materialId": "mat-partition",
+        "refLine": "axis"
+      },
+      "wt-200": {
+        "id": "wt-200",
+        "name": "Наружная 200",
+        "thickness": 200,
+        "height": 3000,
+        "materialId": "mat-exterior",
+        "refLine": "axis"
+      },
+      "wt-250": {
+        "id": "wt-250",
+        "name": "Несущая 250",
+        "thickness": 250,
+        "height": 3000,
+        "materialId": "mat-bearing",
+        "refLine": "axis"
+      },
+      "wt-300": {
+        "id": "wt-300",
+        "name": "Наружная 300",
+        "thickness": 300,
+        "height": 3000,
+        "materialId": "mat-exterior",
+        "refLine": "axis"
+      },
+      "wt-400": {
+        "id": "wt-400",
+        "name": "Наружная 400",
+        "thickness": 400,
+        "height": 2800,
+        "materialId": "mat-exterior",
+        "refLine": "axis"
+      },
+      "wt-mob-200": {
+        "id": "wt-mob-200",
+        "name": "Перегородка 200",
+        "thickness": 200,
+        "height": 2800,
+        "materialId": "mat-partition",
+        "refLine": "axis"
+      }
+    },
+    "doorTypes": {
+      "dt-700": {
+        "id": "dt-700",
+        "name": "Дверь 700",
+        "width": 700,
+        "height": 2100,
+        "frame": 40,
+        "leafMaterial": "white"
+      },
+      "dt-800": {
+        "id": "dt-800",
+        "name": "Дверь 800",
+        "width": 800,
+        "height": 2100,
+        "frame": 40,
+        "leafMaterial": "wood"
+      },
+      "dt-900": {
+        "id": "dt-900",
+        "name": "Дверь 900",
+        "width": 900,
+        "height": 2100,
+        "frame": 45,
+        "leafMaterial": "wood"
+      },
+      "dt-1000": {
+        "id": "dt-1000",
+        "name": "Входная 1000",
+        "width": 1000,
+        "height": 2200,
+        "frame": 55,
+        "leafMaterial": "graphite"
+      },
+      "dt-mob-int": {
+        "id": "dt-mob-int",
+        "name": "Дверь 1000 × 2000",
+        "width": 1000,
+        "height": 2000,
+        "frame": 40,
+        "leafMaterial": "wood"
+      },
+      "dt-mob-entry": {
+        "id": "dt-mob-entry",
+        "name": "Входная 1000 × 2000",
+        "width": 1000,
+        "height": 2000,
+        "frame": 55,
+        "leafMaterial": "graphite"
+      }
+    },
+    "windowTypes": {
+      "win-1200": {
+        "id": "win-1200",
+        "name": "Окно 1200 × 1500",
+        "width": 1200,
+        "height": 1500,
+        "sill": 900,
+        "frame": 50,
+        "sashes": 2
+      },
+      "win-1500": {
+        "id": "win-1500",
+        "name": "Окно 1500 × 1500",
+        "width": 1500,
+        "height": 1500,
+        "sill": 900,
+        "frame": 50,
+        "sashes": 2
+      },
+      "win-1800": {
+        "id": "win-1800",
+        "name": "Окно 1800 × 1500",
+        "width": 1800,
+        "height": 1500,
+        "sill": 900,
+        "frame": 50,
+        "sashes": 3
+      },
+      "win-mob-3850": {
+        "id": "win-mob-3850",
+        "name": "Витраж 3850 × 2800",
+        "width": 3850,
+        "height": 2800,
+        "sill": 0,
+        "frame": 50,
+        "sashes": 3
+      },
+      "win-mob-1100h": {
+        "id": "win-mob-1100h",
+        "name": "Витраж 1100 × 2800",
+        "width": 1100,
+        "height": 2800,
+        "sill": 0,
+        "frame": 50,
+        "sashes": 2
+      },
+      "win-mob-1120": {
+        "id": "win-mob-1120",
+        "name": "Окно 1120 × 1740",
+        "width": 1120,
+        "height": 1740,
+        "sill": 1060,
+        "frame": 50,
+        "sashes": 2
+      },
+      "win-mob-700": {
+        "id": "win-mob-700",
+        "name": "Окно 700 × 1965",
+        "width": 700,
+        "height": 1965,
+        "sill": 835,
+        "frame": 50,
+        "sashes": 1
+      },
+      "win-mob-1600h": {
+        "id": "win-mob-1600h",
+        "name": "Витраж 1600 × 2300",
+        "width": 1600,
+        "height": 2300,
+        "sill": 500,
+        "frame": 50,
+        "sashes": 3
+      },
+      "win-mob-1100": {
+        "id": "win-mob-1100",
+        "name": "Окно 1100 × 1965",
+        "width": 1100,
+        "height": 1965,
+        "sill": 835,
+        "frame": 50,
+        "sashes": 2
+      },
+      "win-mob-2100": {
+        "id": "win-mob-2100",
+        "name": "Витраж 2100 × 1965",
+        "width": 2100,
+        "height": 1965,
+        "sill": 835,
+        "frame": 50,
+        "sashes": 3
+      },
+      "win-mob-800": {
+        "id": "win-mob-800",
+        "name": "Окно 800 × 1965",
+        "width": 800,
+        "height": 1965,
+        "sill": 835,
+        "frame": 50,
+        "sashes": 1
+      },
+      "win-mob-900": {
+        "id": "win-mob-900",
+        "name": "Окно 900 × 1965",
+        "width": 900,
+        "height": 1965,
+        "sill": 835,
+        "frame": 50,
+        "sashes": 2
+      },
+      "win-mob-1600": {
+        "id": "win-mob-1600",
+        "name": "Витраж 1600 × 1965",
+        "width": 1600,
+        "height": 1965,
+        "sill": 835,
+        "frame": 50,
+        "sashes": 3
+      }
+    },
+    "furnitureTypes": {
+      "ft-sofa-2": {
+        "id": "ft-sofa-2",
+        "name": "Диван двухместный",
+        "kind": "sofa",
+        "variant": "sofa",
+        "width": 1600,
+        "depth": 900,
+        "height": 820,
+        "sections": 2
+      },
+      "ft-sofa-3": {
+        "id": "ft-sofa-3",
+        "name": "Диван трёхместный",
+        "kind": "sofa",
+        "variant": "sofa",
+        "width": 2200,
+        "depth": 950,
+        "height": 820,
+        "sections": 3
+      },
+      "ft-sofa-corner": {
+        "id": "ft-sofa-corner",
+        "name": "Диван угловой модульный",
+        "kind": "sofa",
+        "variant": "corner",
+        "width": 2600,
+        "depth": 1800,
+        "height": 820,
+        "sections": 3
+      },
+      "ft-armchair": {
+        "id": "ft-armchair",
+        "name": "Кресло",
+        "kind": "sofa",
+        "variant": "sofa",
+        "width": 850,
+        "depth": 850,
+        "height": 800,
+        "sections": 1
+      },
+      "ft-table-dining": {
+        "id": "ft-table-dining",
+        "name": "Стол обеденный",
+        "kind": "table",
+        "variant": "dining",
+        "width": 1600,
+        "depth": 900,
+        "height": 750,
+        "sections": 1
+      },
+      "ft-table-coffee": {
+        "id": "ft-table-coffee",
+        "name": "Стол журнальный",
+        "kind": "table",
+        "variant": "coffee",
+        "width": 1000,
+        "depth": 550,
+        "height": 420,
+        "sections": 1
+      },
+      "ft-table-desk": {
+        "id": "ft-table-desk",
+        "name": "Стол рабочий",
+        "kind": "table",
+        "variant": "desk",
+        "width": 1200,
+        "depth": 600,
+        "height": 750,
+        "sections": 1
+      },
+      "ft-table-round-800": {
+        "id": "ft-table-round-800",
+        "name": "Стол круглый 800",
+        "kind": "table",
+        "variant": "round",
+        "width": 800,
+        "depth": 800,
+        "height": 750,
+        "sections": 1
+      },
+      "ft-table-round-1000": {
+        "id": "ft-table-round-1000",
+        "name": "Стол круглый 1000",
+        "kind": "table",
+        "variant": "round",
+        "width": 1000,
+        "depth": 1000,
+        "height": 750,
+        "sections": 1
+      },
+      "ft-table-round-1200": {
+        "id": "ft-table-round-1200",
+        "name": "Стол круглый 1200",
+        "kind": "table",
+        "variant": "round",
+        "width": 1200,
+        "depth": 1200,
+        "height": 750,
+        "sections": 1
+      },
+      "ft-table-round-1400": {
+        "id": "ft-table-round-1400",
+        "name": "Стол круглый 1400",
+        "kind": "table",
+        "variant": "round",
+        "width": 1400,
+        "depth": 1400,
+        "height": 750,
+        "sections": 1
+      },
+      "ft-chair": {
+        "id": "ft-chair",
+        "name": "Стул",
+        "kind": "chair",
+        "variant": "chair",
+        "width": 450,
+        "depth": 480,
+        "height": 860,
+        "sections": 1
+      },
+      "ft-stool-bar": {
+        "id": "ft-stool-bar",
+        "name": "Барный стул",
+        "kind": "chair",
+        "variant": "bar",
+        "width": 400,
+        "depth": 400,
+        "height": 1050,
+        "sections": 1
+      },
+      "ft-bed-single": {
+        "id": "ft-bed-single",
+        "name": "Кровать односпальная",
+        "kind": "bed",
+        "variant": "bed",
+        "width": 900,
+        "depth": 2050,
+        "height": 900,
+        "sections": 1
+      },
+      "ft-bed-double": {
+        "id": "ft-bed-double",
+        "name": "Кровать двуспальная",
+        "kind": "bed",
+        "variant": "bed",
+        "width": 1600,
+        "depth": 2050,
+        "height": 900,
+        "sections": 2
+      },
+      "ft-wardrobe-2": {
+        "id": "ft-wardrobe-2",
+        "name": "Шкаф 2-створчатый",
+        "kind": "cabinet",
+        "variant": "doors",
+        "width": 1200,
+        "depth": 600,
+        "height": 2400,
+        "sections": 2
+      },
+      "ft-wardrobe-3": {
+        "id": "ft-wardrobe-3",
+        "name": "Шкаф 3-створчатый",
+        "kind": "cabinet",
+        "variant": "doors",
+        "width": 1800,
+        "depth": 600,
+        "height": 2400,
+        "sections": 3
+      },
+      "ft-dresser": {
+        "id": "ft-dresser",
+        "name": "Комод",
+        "kind": "cabinet",
+        "variant": "drawers",
+        "width": 1000,
+        "depth": 450,
+        "height": 850,
+        "sections": 3
+      },
+      "ft-shelving": {
+        "id": "ft-shelving",
+        "name": "Стеллаж",
+        "kind": "cabinet",
+        "variant": "open",
+        "width": 800,
+        "depth": 350,
+        "height": 1800,
+        "sections": 4
+      },
+      "ft-cloakroom-1200": {
+        "id": "ft-cloakroom-1200",
+        "name": "Гардеробный шкаф 1200",
+        "kind": "cabinet",
+        "variant": "wardrobe",
+        "width": 1200,
+        "depth": 600,
+        "height": 2400,
+        "sections": 2
+      },
+      "ft-cloakroom-1600": {
+        "id": "ft-cloakroom-1600",
+        "name": "Гардеробный шкаф 1600",
+        "kind": "cabinet",
+        "variant": "wardrobe",
+        "width": 1600,
+        "depth": 600,
+        "height": 2400,
+        "sections": 2
+      },
+      "ft-tv-console": {
+        "id": "ft-tv-console",
+        "name": "Тумба ТВ",
+        "kind": "cabinet",
+        "variant": "doors",
+        "width": 1600,
+        "depth": 400,
+        "height": 450,
+        "sections": 2
+      },
+      "ft-console-800": {
+        "id": "ft-console-800",
+        "name": "Подвесная консоль 800",
+        "kind": "cabinet",
+        "variant": "console",
+        "width": 800,
+        "depth": 350,
+        "height": 200,
+        "sections": 2,
+        "elevation": 650
+      },
+      "ft-console-1000": {
+        "id": "ft-console-1000",
+        "name": "Подвесная консоль 1000",
+        "kind": "cabinet",
+        "variant": "console",
+        "width": 1000,
+        "depth": 350,
+        "height": 200,
+        "sections": 2,
+        "elevation": 650
+      },
+      "ft-console-1200": {
+        "id": "ft-console-1200",
+        "name": "Подвесная консоль 1200",
+        "kind": "cabinet",
+        "variant": "console",
+        "width": 1200,
+        "depth": 350,
+        "height": 200,
+        "sections": 3,
+        "elevation": 650
+      },
+      "ft-console-1400": {
+        "id": "ft-console-1400",
+        "name": "Подвесная консоль 1400",
+        "kind": "cabinet",
+        "variant": "console",
+        "width": 1400,
+        "depth": 350,
+        "height": 200,
+        "sections": 3,
+        "elevation": 650
+      },
+      "ft-console-1600": {
+        "id": "ft-console-1600",
+        "name": "Подвесная консоль 1600",
+        "kind": "cabinet",
+        "variant": "console",
+        "width": 1600,
+        "depth": 350,
+        "height": 200,
+        "sections": 4,
+        "elevation": 650
+      },
+      "ft-tv-43": {
+        "id": "ft-tv-43",
+        "name": "Телевизор 43″",
+        "kind": "tv",
+        "variant": "43",
+        "width": 980,
+        "depth": 60,
+        "height": 560,
+        "sections": 1,
+        "elevation": 600
+      },
+      "ft-tv-50": {
+        "id": "ft-tv-50",
+        "name": "Телевизор 50″",
+        "kind": "tv",
+        "variant": "50",
+        "width": 1140,
+        "depth": 60,
+        "height": 650,
+        "sections": 1,
+        "elevation": 600
+      },
+      "ft-tv-55": {
+        "id": "ft-tv-55",
+        "name": "Телевизор 55″",
+        "kind": "tv",
+        "variant": "55",
+        "width": 1250,
+        "depth": 60,
+        "height": 710,
+        "sections": 1,
+        "elevation": 600
+      },
+      "ft-tv-65": {
+        "id": "ft-tv-65",
+        "name": "Телевизор 65″",
+        "kind": "tv",
+        "variant": "65",
+        "width": 1480,
+        "depth": 60,
+        "height": 840,
+        "sections": 1,
+        "elevation": 600
+      },
+      "ft-kitchen-200": {
+        "id": "ft-kitchen-200",
+        "name": "Кухонный модуль 200",
+        "kind": "kitchen",
+        "variant": "plain",
+        "width": 200,
+        "depth": 600,
+        "height": 850,
+        "sections": 1
+      },
+      "ft-kitchen-300": {
+        "id": "ft-kitchen-300",
+        "name": "Кухонный модуль 300",
+        "kind": "kitchen",
+        "variant": "plain",
+        "width": 300,
+        "depth": 600,
+        "height": 850,
+        "sections": 1
+      },
+      "ft-kitchen-400": {
+        "id": "ft-kitchen-400",
+        "name": "Кухонный модуль 400",
+        "kind": "kitchen",
+        "variant": "plain",
+        "width": 400,
+        "depth": 600,
+        "height": 850,
+        "sections": 1
+      },
+      "ft-kitchen-500": {
+        "id": "ft-kitchen-500",
+        "name": "Кухонный модуль 500",
+        "kind": "kitchen",
+        "variant": "plain",
+        "width": 500,
+        "depth": 600,
+        "height": 850,
+        "sections": 1
+      },
+      "ft-kitchen-600": {
+        "id": "ft-kitchen-600",
+        "name": "Кухонный модуль 600",
+        "kind": "kitchen",
+        "variant": "plain",
+        "width": 600,
+        "depth": 600,
+        "height": 850,
+        "sections": 1
+      },
+      "ft-kitchen-700": {
+        "id": "ft-kitchen-700",
+        "name": "Кухонный модуль 700",
+        "kind": "kitchen",
+        "variant": "plain",
+        "width": 700,
+        "depth": 600,
+        "height": 850,
+        "sections": 1
+      },
+      "ft-kitchen-800": {
+        "id": "ft-kitchen-800",
+        "name": "Кухонный модуль 800",
+        "kind": "kitchen",
+        "variant": "plain",
+        "width": 800,
+        "depth": 600,
+        "height": 850,
+        "sections": 1
+      },
+      "ft-kitchen-900": {
+        "id": "ft-kitchen-900",
+        "name": "Кухонный модуль 900",
+        "kind": "kitchen",
+        "variant": "plain",
+        "width": 900,
+        "depth": 600,
+        "height": 850,
+        "sections": 1
+      },
+      "ft-kitchen-1000": {
+        "id": "ft-kitchen-1000",
+        "name": "Кухонный модуль 1000",
+        "kind": "kitchen",
+        "variant": "plain",
+        "width": 1000,
+        "depth": 600,
+        "height": 850,
+        "sections": 1
+      },
+      "ft-kitchen-sink": {
+        "id": "ft-kitchen-sink",
+        "name": "Мойка",
+        "kind": "kitchen",
+        "variant": "sink",
+        "width": 600,
+        "depth": 600,
+        "height": 850,
+        "sections": 1
+      },
+      "ft-kitchen-stove": {
+        "id": "ft-kitchen-stove",
+        "name": "Варочная панель",
+        "kind": "kitchen",
+        "variant": "stove",
+        "width": 600,
+        "depth": 600,
+        "height": 850,
+        "sections": 1
+      },
+      "ft-fridge": {
+        "id": "ft-fridge",
+        "name": "Холодильник",
+        "kind": "kitchen",
+        "variant": "fridge",
+        "width": 600,
+        "depth": 650,
+        "height": 1850,
+        "sections": 1
+      },
+      "ft-wc": {
+        "id": "ft-wc",
+        "name": "Унитаз",
+        "kind": "wc",
+        "variant": "wc",
+        "width": 380,
+        "depth": 800,
+        "height": 780,
+        "sections": 1
+      },
+      "ft-bath": {
+        "id": "ft-bath",
+        "name": "Ванна",
+        "kind": "bath",
+        "variant": "bath",
+        "width": 1700,
+        "depth": 750,
+        "height": 580,
+        "sections": 1
+      },
+      "ft-shower": {
+        "id": "ft-shower",
+        "name": "Душевая кабина",
+        "kind": "shower",
+        "variant": "shower",
+        "width": 900,
+        "depth": 900,
+        "height": 2100,
+        "sections": 1
+      },
+      "ft-basin": {
+        "id": "ft-basin",
+        "name": "Раковина с тумбой",
+        "kind": "basin",
+        "variant": "basin",
+        "width": 600,
+        "depth": 450,
+        "height": 850,
+        "sections": 1
+      }
+    },
+    "nodes": {
+      "node-1": {
+        "id": "node-1",
+        "x": 200,
+        "y": 10300
+      },
+      "node-2": {
+        "id": "node-2",
+        "x": 14300,
+        "y": 10300
+      },
+      "node-3": {
+        "id": "node-3",
+        "x": 14300,
+        "y": 200
+      },
+      "node-4": {
+        "id": "node-4",
+        "x": 200,
+        "y": 200
+      },
+      "node-5": {
+        "id": "node-5",
+        "x": 7400,
+        "y": 10300
+      },
+      "node-6": {
+        "id": "node-6",
+        "x": 7400,
+        "y": 6400
+      },
+      "node-7": {
+        "id": "node-7",
+        "x": 14300,
+        "y": 6400
+      },
+      "node-8": {
+        "id": "node-8",
+        "x": 10100,
+        "y": 10300
+      },
+      "node-9": {
+        "id": "node-9",
+        "x": 10100,
+        "y": 6400
+      },
+      "node-10": {
+        "id": "node-10",
+        "x": 10100,
+        "y": 8300
+      },
+      "node-11": {
+        "id": "node-11",
+        "x": 7400,
+        "y": 8300
+      },
+      "node-12": {
+        "id": "node-12",
+        "x": 11300,
+        "y": 7000
+      },
+      "node-13": {
+        "id": "node-13",
+        "x": 11300,
+        "y": 6400
+      },
+      "node-14": {
+        "id": "node-14",
+        "x": 11300,
+        "y": 6400
+      },
+      "node-15": {
+        "id": "node-15",
+        "x": 11300,
+        "y": 3600
+      },
+      "node-16": {
+        "id": "node-16",
+        "x": 14300,
+        "y": 3600
+      },
+      "node-17": {
+        "id": "node-17",
+        "x": 6100,
+        "y": 4700
+      },
+      "node-18": {
+        "id": "node-18",
+        "x": 6100,
+        "y": 200
+      },
+      "node-19": {
+        "id": "node-19",
+        "x": 11300,
+        "y": 4700
+      },
+      "node-20": {
+        "id": "node-20",
+        "x": 9500,
+        "y": 4700
+      },
+      "node-21": {
+        "id": "node-21",
+        "x": 9500,
+        "y": 2350
+      },
+      "node-22": {
+        "id": "node-22",
+        "x": 10000,
+        "y": 2350
+      },
+      "node-23": {
+        "id": "node-23",
+        "x": 10000,
+        "y": 200
+      },
+      "node-24": {
+        "id": "node-24",
+        "x": 6100,
+        "y": 2580
+      },
+      "node-25": {
+        "id": "node-25",
+        "x": 200,
+        "y": 2580
+      },
+      "node-26": {
+        "id": "node-26",
+        "x": 3000,
+        "y": 2580
+      },
+      "node-27": {
+        "id": "node-27",
+        "x": 3000,
+        "y": 200
+      },
+      "node-28": {
+        "id": "node-28",
+        "x": 4200,
+        "y": 4280
+      },
+      "node-29": {
+        "id": "node-29",
+        "x": 200,
+        "y": 4280
+      },
+      "node-30": {
+        "id": "node-30",
+        "x": 7400,
+        "y": 6400
+      },
+      "node-31": {
+        "id": "node-31",
+        "x": 6680,
+        "y": 6400
+      }
+    },
+    "walls": {
+      "wall-1": {
+        "id": "wall-1",
+        "typeId": "wt-400",
+        "levelId": "level-1",
+        "aNodeId": "node-1",
+        "bNodeId": "node-2"
+      },
+      "wall-2": {
+        "id": "wall-2",
+        "typeId": "wt-400",
+        "levelId": "level-1",
+        "aNodeId": "node-2",
+        "bNodeId": "node-3"
+      },
+      "wall-3": {
+        "id": "wall-3",
+        "typeId": "wt-400",
+        "levelId": "level-1",
+        "aNodeId": "node-4",
+        "bNodeId": "node-3"
+      },
+      "wall-4": {
+        "id": "wall-4",
+        "typeId": "wt-400",
+        "levelId": "level-1",
+        "aNodeId": "node-1",
+        "bNodeId": "node-4"
+      },
+      "wall-5": {
+        "id": "wall-5",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-5",
+        "bNodeId": "node-6"
+      },
+      "wall-6": {
+        "id": "wall-6",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-6",
+        "bNodeId": "node-7"
+      },
+      "wall-7": {
+        "id": "wall-7",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-8",
+        "bNodeId": "node-9"
+      },
+      "wall-8": {
+        "id": "wall-8",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-10",
+        "bNodeId": "node-11"
+      },
+      "wall-9": {
+        "id": "wall-9",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-12",
+        "bNodeId": "node-13"
+      },
+      "wall-10": {
+        "id": "wall-10",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-14",
+        "bNodeId": "node-15"
+      },
+      "wall-11": {
+        "id": "wall-11",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-15",
+        "bNodeId": "node-16"
+      },
+      "wall-12": {
+        "id": "wall-12",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-17",
+        "bNodeId": "node-18"
+      },
+      "wall-13": {
+        "id": "wall-13",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-17",
+        "bNodeId": "node-19"
+      },
+      "wall-14": {
+        "id": "wall-14",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-20",
+        "bNodeId": "node-21"
+      },
+      "wall-15": {
+        "id": "wall-15",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-22",
+        "bNodeId": "node-21"
+      },
+      "wall-16": {
+        "id": "wall-16",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-22",
+        "bNodeId": "node-23"
+      },
+      "wall-17": {
+        "id": "wall-17",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-24",
+        "bNodeId": "node-25"
+      },
+      "wall-18": {
+        "id": "wall-18",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-26",
+        "bNodeId": "node-27"
+      },
+      "wall-19": {
+        "id": "wall-19",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-28",
+        "bNodeId": "node-29"
+      },
+      "wall-20": {
+        "id": "wall-20",
+        "typeId": "wt-mob-200",
+        "levelId": "level-1",
+        "aNodeId": "node-30",
+        "bNodeId": "node-31"
+      }
+    },
+    "tees": {
+      "tee-1": {
+        "id": "tee-1",
+        "nodeId": "node-5",
+        "hostWallId": "wall-1"
+      },
+      "tee-2": {
+        "id": "tee-2",
+        "nodeId": "node-7",
+        "hostWallId": "wall-2"
+      },
+      "tee-3": {
+        "id": "tee-3",
+        "nodeId": "node-8",
+        "hostWallId": "wall-1"
+      },
+      "tee-4": {
+        "id": "tee-4",
+        "nodeId": "node-9",
+        "hostWallId": "wall-6"
+      },
+      "tee-5": {
+        "id": "tee-5",
+        "nodeId": "node-10",
+        "hostWallId": "wall-7"
+      },
+      "tee-6": {
+        "id": "tee-6",
+        "nodeId": "node-11",
+        "hostWallId": "wall-5"
+      },
+      "tee-7": {
+        "id": "tee-7",
+        "nodeId": "node-13",
+        "hostWallId": "wall-6"
+      },
+      "tee-8": {
+        "id": "tee-8",
+        "nodeId": "node-14",
+        "hostWallId": "wall-6"
+      },
+      "tee-9": {
+        "id": "tee-9",
+        "nodeId": "node-16",
+        "hostWallId": "wall-2"
+      },
+      "tee-10": {
+        "id": "tee-10",
+        "nodeId": "node-18",
+        "hostWallId": "wall-3"
+      },
+      "tee-11": {
+        "id": "tee-11",
+        "nodeId": "node-19",
+        "hostWallId": "wall-10"
+      },
+      "tee-12": {
+        "id": "tee-12",
+        "nodeId": "node-20",
+        "hostWallId": "wall-13"
+      },
+      "tee-13": {
+        "id": "tee-13",
+        "nodeId": "node-23",
+        "hostWallId": "wall-3"
+      },
+      "tee-14": {
+        "id": "tee-14",
+        "nodeId": "node-24",
+        "hostWallId": "wall-12"
+      },
+      "tee-15": {
+        "id": "tee-15",
+        "nodeId": "node-25",
+        "hostWallId": "wall-4"
+      },
+      "tee-16": {
+        "id": "tee-16",
+        "nodeId": "node-26",
+        "hostWallId": "wall-17"
+      },
+      "tee-17": {
+        "id": "tee-17",
+        "nodeId": "node-27",
+        "hostWallId": "wall-3"
+      },
+      "tee-18": {
+        "id": "tee-18",
+        "nodeId": "node-29",
+        "hostWallId": "wall-4"
+      }
+    },
+    "openings": {
+      "door-1": {
+        "id": "door-1",
+        "kind": "door",
+        "wallId": "wall-6",
+        "typeId": "dt-mob-int",
+        "offset": 1300,
+        "hinge": "start",
+        "swing": "right",
+        "isOpen": false
+      },
+      "door-2": {
+        "id": "door-2",
+        "kind": "door",
+        "wallId": "wall-6",
+        "typeId": "dt-mob-int",
+        "offset": 2800,
+        "hinge": "start",
+        "swing": "right",
+        "isOpen": false
+      },
+      "door-3": {
+        "id": "door-3",
+        "kind": "door",
+        "wallId": "wall-10",
+        "typeId": "dt-mob-int",
+        "offset": 350,
+        "hinge": "start",
+        "swing": "right",
+        "isOpen": false
+      },
+      "door-4": {
+        "id": "door-4",
+        "kind": "door",
+        "wallId": "wall-13",
+        "typeId": "dt-mob-int",
+        "offset": 4100,
+        "hinge": "start",
+        "swing": "right",
+        "isOpen": false
+      },
+      "door-5": {
+        "id": "door-5",
+        "kind": "door",
+        "wallId": "wall-13",
+        "typeId": "dt-mob-int",
+        "offset": 2080,
+        "hinge": "start",
+        "swing": "right",
+        "isOpen": false
+      },
+      "door-6": {
+        "id": "door-6",
+        "kind": "door",
+        "wallId": "wall-17",
+        "typeId": "dt-mob-int",
+        "offset": 4000,
+        "hinge": "start",
+        "swing": "right",
+        "isOpen": false
+      },
+      "door-7": {
+        "id": "door-7",
+        "kind": "door",
+        "wallId": "wall-17",
+        "typeId": "dt-mob-int",
+        "offset": 700,
+        "hinge": "start",
+        "swing": "right",
+        "isOpen": false
+      },
+      "door-8": {
+        "id": "door-8",
+        "kind": "door",
+        "wallId": "wall-4",
+        "typeId": "dt-mob-entry",
+        "offset": 6540,
+        "hinge": "start",
+        "swing": "right",
+        "isOpen": false
+      },
+      "door-9": {
+        "id": "door-9",
+        "kind": "door",
+        "wallId": "wall-7",
+        "typeId": "dt-mob-int",
+        "offset": 200,
+        "hinge": "start",
+        "swing": "right",
+        "isOpen": false
+      },
+      "window-10": {
+        "id": "window-10",
+        "kind": "window",
+        "wallId": "wall-4",
+        "typeId": "win-mob-3850",
+        "offset": 1200
+      },
+      "window-11": {
+        "id": "window-11",
+        "kind": "window",
+        "wallId": "wall-1",
+        "typeId": "win-mob-1100h",
+        "offset": 2100
+      },
+      "window-12": {
+        "id": "window-12",
+        "kind": "window",
+        "wallId": "wall-1",
+        "typeId": "win-mob-1120",
+        "offset": 4940
+      },
+      "window-13": {
+        "id": "window-13",
+        "kind": "window",
+        "wallId": "wall-1",
+        "typeId": "win-mob-700",
+        "offset": 8880
+      },
+      "window-14": {
+        "id": "window-14",
+        "kind": "window",
+        "wallId": "wall-1",
+        "typeId": "win-mob-1600h",
+        "offset": 11200
+      },
+      "window-15": {
+        "id": "window-15",
+        "kind": "window",
+        "wallId": "wall-2",
+        "typeId": "win-mob-1100",
+        "offset": 7600
+      },
+      "window-16": {
+        "id": "window-16",
+        "kind": "window",
+        "wallId": "wall-2",
+        "typeId": "win-mob-2100",
+        "offset": 4200
+      },
+      "window-17": {
+        "id": "window-17",
+        "kind": "window",
+        "wallId": "wall-3",
+        "typeId": "win-mob-800",
+        "offset": 4340
+      },
+      "window-18": {
+        "id": "window-18",
+        "kind": "window",
+        "wallId": "wall-3",
+        "typeId": "win-mob-900",
+        "offset": 10300
+      },
+      "window-19": {
+        "id": "window-19",
+        "kind": "window",
+        "wallId": "wall-3",
+        "typeId": "win-mob-1600",
+        "offset": 7200
+      }
+    },
+    "dimensions": {},
+    "furniture": {},
+    "rooms": [
+      {
+        "id": "room-1",
+        "number": 4,
+        "name": "Кухня-гостиная · Прихожая · Коридор",
+        "levelId": "level-1",
+        "areaM2": 53.41,
+        "perimeterM": 45.28,
+        "seed": {
+          "x": 7250,
+          "y": 5250
+        },
+        "floor": {
+          "finishId": "ff-laminate"
+        }
+      },
+      {
+        "id": "room-2",
+        "number": 9,
+        "name": "М.Спальня",
+        "levelId": "level-1",
+        "areaM2": 13.94,
+        "perimeterM": 16,
+        "seed": {
+          "x": 10800,
+          "y": 8300
+        },
+        "floor": {
+          "finishId": "ff-laminate"
+        }
+      },
+      {
+        "id": "room-4",
+        "number": 10,
+        "name": "М.С/У",
+        "levelId": "level-1",
+        "areaM2": 4.25,
+        "perimeterM": 8.4,
+        "seed": {
+          "x": 8750,
+          "y": 9250
+        },
+        "floor": {
+          "finishId": "ff-laminate"
+        }
+      },
+      {
+        "id": "room-5",
+        "number": 11,
+        "name": "С/У",
+        "levelId": "level-1",
+        "areaM2": 4.25,
+        "perimeterM": 8.4,
+        "seed": {
+          "x": 8750,
+          "y": 7350
+        },
+        "floor": {
+          "finishId": "ff-laminate"
+        }
+      },
+      {
+        "id": "room-6",
+        "number": 8,
+        "name": "Кабинет",
+        "levelId": "level-1",
+        "areaM2": 7.02,
+        "perimeterM": 10.6,
+        "seed": {
+          "x": 12750,
+          "y": 5000
+        },
+        "floor": {
+          "finishId": "ff-laminate"
+        }
+      },
+      {
+        "id": "room-7",
+        "number": 6,
+        "name": "Спальня",
+        "levelId": "level-1",
+        "areaM2": 14.37,
+        "perimeterM": 15.8,
+        "seed": {
+          "x": 8339.58,
+          "y": 2494.79
+        },
+        "floor": {
+          "finishId": "ff-laminate"
+        }
+      },
+      {
+        "id": "room-8",
+        "number": 7,
+        "name": "Спальня",
+        "levelId": "level-1",
+        "areaM2": 14.69,
+        "perimeterM": 17.4,
+        "seed": {
+          "x": 11639.06,
+          "y": 1957.81
+        },
+        "floor": {
+          "finishId": "ff-laminate"
+        }
+      },
+      {
+        "id": "room-9",
+        "number": 3,
+        "name": "Тех.пом",
+        "levelId": "level-1",
+        "areaM2": 6.03,
+        "perimeterM": 9.96,
+        "seed": {
+          "x": 3200,
+          "y": 1440
+        },
+        "floor": {
+          "finishId": "ff-laminate"
+        }
+      },
+      {
+        "id": "room-10",
+        "number": 2,
+        "name": "Гардероб",
+        "levelId": "level-1",
+        "areaM2": 5.2,
+        "perimeterM": 9.16,
+        "seed": {
+          "x": 1650,
+          "y": 1440
+        },
+        "floor": {
+          "finishId": "ff-laminate"
+        }
+      }
+    ],
+    "finishes": {
+      "fin-white": {
+        "id": "fin-white",
+        "name": "Краска · белая матовая",
+        "color": "#F1ECE4"
+      },
+      "fin-sand": {
+        "id": "fin-sand",
+        "name": "Краска · тёплый песок",
+        "color": "#D9C7AD"
+      },
+      "fin-terra": {
+        "id": "fin-terra",
+        "name": "Краска · терракота",
+        "color": "#C85724"
+      },
+      "fin-graphite": {
+        "id": "fin-graphite",
+        "name": "Краска · графит",
+        "color": "#3A4449"
+      }
+    },
+    "paints": {},
+    "floorFinishes": {
+      "ff-laminate": {
+        "id": "ff-laminate",
+        "name": "Ламинат · дуб натуральный",
+        "color": "#D8B98A"
+      },
+      "ff-parquet": {
+        "id": "ff-parquet",
+        "name": "Паркет · янтарь",
+        "color": "#C08A52"
+      },
+      "ff-tile": {
+        "id": "ff-tile",
+        "name": "Плитка · светлая",
+        "color": "#D9D6CF"
+      },
+      "ff-porcelain": {
+        "id": "ff-porcelain",
+        "name": "Керамогранит · графит",
+        "color": "#8C9196"
+      }
+    },
+    "counters": {
+      "wall": 20,
+      "node": 31,
+      "tee": 18,
+      "opening": 19,
+      "dimension": 0,
+      "room": 10,
+      "type": 0,
+      "furniture": 0
+    },
+    "createdAt": "2026-12-30T18:35:21.714Z",
+    "updatedAt": "2026-12-30T18:35:21.958Z"
+  }
+}
